@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Queue_With_Array", "Queue_With_Array\Queue_With_Array.csproj", "{98FBEBB8-DB93-49F2-AC18-703C2948528B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{98FBEBB8-DB93-49F2-AC18-703C2948528B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98FBEBB8-DB93-49F2-AC18-703C2948528B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98FBEBB8-DB93-49F2-AC18-703C2948528B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98FBEBB8-DB93-49F2-AC18-703C2948528B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F03250D3-44FC-4B19-A3C1-901576D49A19}
+	EndGlobalSection
+EndGlobal
